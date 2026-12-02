@@ -1,5 +1,5 @@
 ---
-title: "Fig. 4: Inferred event ordering and molecular phenotypes in GBM"
+title: "Figure 4. Chromosome gain timing and survival across three glioblastoma histories"
 output:
   html_document:
     self_contained: true
@@ -10,35 +10,34 @@ params:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo=TRUE,message=FALSE,warning=FALSE)
-repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)),'..'))
-out <- if(is.null(params$output_dir))file.path(repo,'outputs')else params$output_dir
+knitr::opts_chunk$set(echo=FALSE,message=FALSE,warning=FALSE)
+repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)), '..'))
+out <- if(is.null(params$output_dir)) file.path(repo,'outputs') else params$output_dir
+if(params$rebuild) {
+  source(file.path(repo,'functions/R/entrypoint.R'))
+  run_reproduction(repo,c('--figures','4','--output-dir',out))
+}
+run <- jsonlite::fromJSON(file.path(out,'run_manifest.json'))
 ```
 
-This standalone package includes the statistical recomputation and data-minimization milestones. Rebuilding requires the author-request inputs described in [data access](../data/external/README.md), alongside the Git inputs. Survival models, displayed Cox contrasts, the gain-timing permutation and all 18 pairwise metric tests are recomputed. Reference artwork is used only for comparison. Panel-level visual review against the current manuscript is complete; small rendering residuals are documented. A future changed render requires renewed review. See the [statistical methods](../docs/STATISTICAL_RECOMPUTATION.md), [scope](../docs/REPRODUCTION_SCOPE.md) and [validation record](../docs/VALIDATION.md).
+## Manuscript layout
 
-```{r reproduce}
-source(file.path(repo,'functions/R/entrypoint.R'))
-if(params$rebuild)run_reproduction(repo,c('--figures','4','--output-dir',out))
-stopifnot(file.exists(file.path(out,'figures/Figure_4.png')))
+```{r manuscript, results='asis', out.width="100%"}
+if(isTRUE(run$editorial_assembly)) {
+  knitr::include_graphics(file.path(out,'manuscript_layout/Figure_4.png'))
+} else {
+  cat('This build used the numeric tables only. The figure appears below.')
+}
 ```
 
-```{r figure, echo=FALSE, out.width="100%"}
+4 | Chromosome gain timing and survival across three GBM histories. a, Plackett–Luce event orderings in the three GBM groups. Lower scores indicate earlier events. Violins show 1,000 realizations per group, with medians and central 95% ranges. Dashed lines mark median whole-genome duplication (WGD) timing. Bars show prevalence in all tumors in each group. b, Kaplan–Meier overall survival through 48 months. Shading shows 95% confidence intervals and ticks mark censoring. The log-rank test uses full follow-up (382 patients, 277 deaths). c, Adjusted Cox hazard ratios and 95% confidence intervals in the same patients. d, Percentage of realizations in which 7q gain or the indicated driver mutation preceded gain of the EGFR-containing region on 7p. e, Timing of chromosome gains and WGD. Circle size shows the fraction of tumors with a timed event, color indicates molecular time and sector angle shows the share of timed burden.
+
+## Redraw from analysis data
+
+The R and Python scripts draw the following panels from processed measurements and model results. Panel letters follow the manuscript. Axis spacing and typography differ from the editorial layout above.
+
+```{r redraw, out.width="100%"}
 knitr::include_graphics(file.path(out,'figures/Figure_4.png'))
 ```
 
-The original manuscript captions and displayed event-label mappings are retained in [reference/main_figure_captions.txt](../reference/main_figure_captions.txt).
-
-The figure is available as a vector PDF in `outputs/figures/Figure_4.pdf`.
-
-```{r statistics}
-checks <- jsonlite::fromJSON(file.path(out,'verification/statistical_verification.json'),simplifyVector=FALSE)
-summary <- do.call(rbind,lapply(names(checks$checks),function(k){
- z<-checks$checks[[k]];data.frame(check=k,pass=z$pass,max_absolute_error=z$maximum_absolute_error)
-}))
-knitr::kable(summary,digits=10,caption='Shared numerical regression checks for this build')
-```
-
-```{r session}
-sessionInfo()
-```
+[Figure script](Fig4.R) · [R Markdown source](Fig4.Rmd) · [Data access](../data/external/README.md) · [Methods and validation](../docs/VALIDATION.md)

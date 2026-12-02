@@ -1,5 +1,5 @@
 ---
-title: "Fig. 5: Amplicon architecture, EGFR amplification and transcriptional states in GBM"
+title: "Figure 5. Mutational heterogeneity, ecDNA oncogenes and RNA states across glioblastoma histories"
 output:
   html_document:
     self_contained: true
@@ -10,40 +10,34 @@ params:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo=TRUE,message=FALSE,warning=FALSE)
-repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)),'..'))
-out <- if(is.null(params$output_dir))file.path(repo,'outputs')else params$output_dir
+knitr::opts_chunk$set(echo=FALSE,message=FALSE,warning=FALSE)
+repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)), '..'))
+out <- if(is.null(params$output_dir)) file.path(repo,'outputs') else params$output_dir
+if(params$rebuild) {
+  source(file.path(repo,'functions/R/entrypoint.R'))
+  run_reproduction(repo,c('--figures','5','--output-dir',out))
+}
+run <- jsonlite::fromJSON(file.path(out,'run_manifest.json'))
 ```
 
-This standalone package includes the statistical recomputation and data-minimization milestones. Rebuilding requires the author-request inputs described in [data access](../data/external/README.md), alongside the Git inputs. Current AC2 summaries and tests, including EGFR expression/fusion tests, are regenerated from curated inputs. RNA-state composition and the recomputed adjusted multinomial test are checked. GSEA and upstream expression normalization/fusion calls remain frozen. Reference artwork is used only for comparison. Panel-level visual review against the current manuscript is complete; small rendering residuals are documented. A future changed render requires renewed review. See the [statistical methods](../docs/STATISTICAL_RECOMPUTATION.md), [scope](../docs/REPRODUCTION_SCOPE.md) and [validation record](../docs/VALIDATION.md).
+## Manuscript layout
 
-```{r reproduce}
-source(file.path(repo,'functions/R/entrypoint.R'))
-if(params$rebuild)run_reproduction(repo,c('--figures','5','--output-dir',out))
-stopifnot(file.exists(file.path(out,'figures/Figure_5.png')))
+```{r manuscript, results='asis', out.width="100%"}
+if(isTRUE(run$editorial_assembly)) {
+  knitr::include_graphics(file.path(out,'manuscript_layout/Figure_5.png'))
+} else {
+  cat('This build used the numeric tables only. The figure appears below.')
+}
 ```
 
-```{r figure, echo=FALSE, out.width="100%"}
+5 | Mutational history, ecDNA oncogenes, and RNA states across GBM histories. a–g, Segment-length-weighted mean gain time per tumor (a), inferred latency from the most recent common ancestor to diagnosis (b), mutant-allele tumor heterogeneity (MATH, c), subclonal mutation fraction (d), percentage of the genome altered (e), allele-specific copy-number burden relative to whole-genome duplication status (f) and ploidy (g). Brackets show Benjamini–Hochberg (BH) q values from permutation tests (a), Wilcoxon tests (b,e,g) or covariate-adjusted models (c,d,f). h, Amplicon architecture in 389 primary tumors. Each tile represents a tumor carrying a filter-passing feature of that class. Color shows the number of such features. Classes can overlap. BFB, breakage–fusion–bridge. FAN, focal amplification in neochromosome. i,j, Oncogene prevalence and co-carriage (i) and the distribution of distinct oncogene counts (j) in 226 tumors with filter-passing extrachromosomal DNA (ecDNA), comprising 97 GBM-1, 85 GBM-2 and 44 GBM-3 tumors. Heatmap triangles mark BH q < 0.05 versus the other groups. Dots show the percentage carrying both genes in each of six recurrent pairs. k–m, Maximum EGFR ecDNA copy number (k), EGFR RNA expression (l) and EGFR fusion class (m). Boxes in a–g,k,l show medians and interquartile ranges (IQRs), with whiskers to 1.5 × IQR. Brackets in k,l give BH-adjusted Wilcoxon comparisons. n, Four Hallmark pathways per contrast, selected by false discovery rate (FDR) after grouping related sets. Score direction follows the column headers. Dot size indicates −log₁₀(FDR), capped at 30, and blanks indicate unselected sets. o, Dominant RNA state by highest signature score. Panels l,n,o use the same 211 primary tumors. The multinomial test adjusts for sequencing center and tumor purity.
+
+## Redraw from analysis data
+
+The R and Python scripts draw the following panels from processed measurements and model results. Panel letters follow the manuscript. Axis spacing and typography differ from the editorial layout above.
+
+```{r redraw, out.width="100%"}
 knitr::include_graphics(file.path(out,'figures/Figure_5.png'))
 ```
 
-The original manuscript captions and displayed event-label mappings are retained in [reference/main_figure_captions.txt](../reference/main_figure_captions.txt).
-
-The figure is available as a vector PDF in `outputs/figures/Figure_5.pdf`.
-
-```{r statistics}
-checks <- jsonlite::fromJSON(file.path(out,'verification/statistical_verification.json'),simplifyVector=FALSE)
-summary <- do.call(rbind,lapply(names(checks$checks),function(k){
- z<-checks$checks[[k]];data.frame(check=k,pass=z$pass,max_absolute_error=z$maximum_absolute_error)
-}))
-knitr::kable(summary,digits=10,caption='Shared numerical regression checks for this build')
-```
-
-```{r ac2_checks}
-ac2 <- jsonlite::fromJSON(file.path(out,'verification/ac2_verification.json'))
-knitr::kable(ac2$tables,caption='Current AC2 table checks; frozen copies are identified explicitly')
-```
-
-```{r session}
-sessionInfo()
-```
+[Figure script](Fig5.R) · [R Markdown source](Fig5.Rmd) · [Data access](../data/external/README.md) · [Methods and validation](../docs/VALIDATION.md)

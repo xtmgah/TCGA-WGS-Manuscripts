@@ -1,49 +1,108 @@
-"""Create separate local code and processed-input archives; never upload or invoke Git."""
+"""Build the local release and author-request archives from their verified inventories."""
+
+import csv
+import gzip
+import hashlib
+import io
+import json
+import os
+import tarfile
+import tempfile
+
 from pathlib import Path
-import csv,gzip,hashlib,io,json,tarfile
-from release_contract import validate
-ROOT=Path(__file__).resolve().parents[2]
-def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def archive(path,entries):
-    # Stable names, permissions and timestamps make the archive auditable.
-    with path.open('wb') as raw,gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0) as zipped,tarfile.open(fileobj=zipped,mode='w') as tar:
-        for source,name in entries:
-            if source.is_symlink():raise ValueError(f'Symlinks are not allowed: {source}')
-            contents=source.read_bytes();info=tarfile.TarInfo(name);info.size=len(contents);info.mode=0o644;info.mtime=0
-            tar.addfile(info,io.BytesIO(contents))
+
+from run import ROOT, inputs
+
+RELEASE = "2026-12-01"
+
+
+def write_archive(destination, entries):
+    """Sort members and fix headers so an identical release has an identical digest."""
+    with tempfile.TemporaryDirectory(dir=destination.parent) as work:
+        staged_path = Path(work) / destination.name
+        with staged_path.open("wb") as staged:
+            with gzip.GzipFile(
+                filename="", mode="wb", fileobj=staged, mtime=0
+            ) as compressed:
+                with tarfile.open(fileobj=compressed, mode="w") as archive:
+                    for source, name in sorted(entries, key=lambda item: item[1]):
+                        if source.is_symlink() or not source.is_file():
+                            raise ValueError(f"Expected a regular file at {source}")
+                        contents = source.read_bytes()
+                        header = tarfile.TarInfo(name)
+                        header.size = len(contents)
+                        header.mode = 0o644
+                        archive.addfile(header, io.BytesIO(contents))
+        os.replace(staged_path, destination)
+    return {
+        "file": destination.name,
+        "members": len(entries),
+        "bytes": destination.stat().st_size,
+        "sha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
+    }
+
+
 def main():
-    distribution=validate(ROOT)
-    target=ROOT/'.local/bundles';target.mkdir(parents=True,exist_ok=True)
-    paths=[ROOT/x for x in ['README.md','.gitignore','requirements.txt','data/manifest.tsv','data/README.md','data/external/README.md','data/input_review.json','data/redistribution_audit.tsv','data/column_audit.tsv']]
-    for folder in ['Rscripts','functions','environment','docs','reference','tests']:
-        paths.extend(p for p in (ROOT/folder).rglob('*') if p.is_file() and not any(x in p.parts for x in ['__pycache__','.DS_Store']) and p.suffix not in ['.pyc','.pyo'])
-    paths=sorted(set(paths));rows=list(csv.DictReader((ROOT/'data/manifest.tsv').open(),delimiter='\t'))
-    paths.extend(ROOT/row['path'] for row in rows if row['tier']=='processed')
-    paths=sorted(set(paths))
-    external=[]
-    for row in rows:
-        p=ROOT/row['path']
-        if not p.is_file() or digest(p)!=row['compressed_sha256']:raise RuntimeError(f'Missing or changed input: {row["id"]}')
-        if row['tier']=='external':external.append((p,str(p.relative_to(ROOT/'data/external'))))
-    for n in range(1,6):
-        if not (ROOT/f'Rscripts/Fig{n}.html').is_file():raise RuntimeError('Render the five HTML reports before packaging.')
-    # Nothing with individual-level data, working files, dependencies or local configuration enters this archive.
-    forbidden=['.local/','outputs/','data/external/files/','.venv/','.Rlib/']
-    entries=[]
-    for p in paths:
-        name=str(p.relative_to(ROOT))
-        if any(name.startswith(x) for x in forbidden):raise RuntimeError(name)
-        if p.stat().st_size>=100_000_000:raise RuntimeError(f'Unexpected large code/repository file: {name}')
-        entries.append((p,name))
-    manifest=[{'path':n,'bytes':p.stat().st_size,'sha256':digest(p)} for p,n in entries]
-    (target/'code_file_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
-    archive(target/'TCGA-PanGliomas-code.tar.gz',entries)
-    archive(target/'panglioma-request-data.tar.gz',external)
-    report={'code_files':len(entries),'external_files':len(external),'archives':[
-        {'file':p.name,'bytes':p.stat().st_size,'sha256':digest(p)} for p in [target/'TCGA-PanGliomas-code.tar.gz',target/'panglioma-request-data.tar.gz']],
-        'distribution_review':distribution,'public_archive_contains_request_data':False,
-        'request_bundle_is_private':True,'raw_sequence_data_included':False,
-        'data_revision':'main-figures-1-5-data-review-v1','study_specific_access_authorization_certified':False}
-    (target/'bundle_manifest.json').write_text(json.dumps(report,indent=2)+'\n')
-    print(json.dumps(report,indent=2))
-if __name__=='__main__':main()
+    external = ROOT / "data/external"
+    tables = inputs(external)
+    with (ROOT / "data/manifest.tsv").open() as handle:
+        manifest = list(csv.DictReader(handle, delimiter="\t"))
+    private = [
+        (tables[row["id"]], "files/" + tables[row["id"]].name)
+        for row in manifest
+        if row["tier"] == "external"
+    ]
+    objects = json.loads((ROOT / "functions/styles/editorial_layout.json").read_text())[
+        "objects"
+    ]
+    for obj in objects:
+        path = external / "editorial" / obj["file"]
+        if hashlib.sha256(path.read_bytes()).hexdigest() != obj["sha256"]:
+            raise ValueError(f"Editorial component differs from manifest: {path.name}")
+        private.append((path, "editorial/" + path.name))
+
+    public = [
+        ROOT / name
+        for name in (
+            "README.md",
+            ".gitignore",
+            "requirements.txt",
+            "data/README.md",
+            "data/external/README.md",
+            "data/manifest.tsv",
+            "data/source_archives.json",
+        )
+    ]
+    public.extend(tables[row["id"]] for row in manifest if row["tier"] == "processed")
+    directories = {
+        "Rscripts": {".R", ".Rmd", ".html"},
+        "functions": {".R", ".py", ".md", ".json", ".ttf", ".txt"},
+        "environment": {".yml", ".json"},
+        "docs": {".md"},
+        "reference": {".pdf", ".tsv", ".txt"},
+        "tests": {".json", ".py"},
+    }
+    for folder, allowed in directories.items():
+        public.extend(
+            p for p in (ROOT / folder).rglob("*") if p.suffix in allowed and p.is_file()
+        )
+    destination = ROOT / ".local/bundles"
+    destination.mkdir(parents=True, exist_ok=True)
+    packages = [
+        write_archive(
+            destination / "TCGA-PanGliomas-code.tar.gz",
+            [(p, p.relative_to(ROOT).as_posix()) for p in public],
+        ),
+        write_archive(
+            destination / f"panglioma-request-data-{RELEASE}.tar.gz", private
+        ),
+    ]
+    report = {"revision": RELEASE, "archives": packages}
+    (destination / "bundle_manifest.json").write_text(
+        json.dumps(report, indent=2) + "\n"
+    )
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()

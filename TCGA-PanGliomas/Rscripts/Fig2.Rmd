@@ -1,5 +1,5 @@
 ---
-title: "Fig. 2: Inferred event ordering and survival in astrocytoma"
+title: "Figure 2. TP53 allele evolution and survival in IDH-mutant astrocytoma"
 output:
   html_document:
     self_contained: true
@@ -10,35 +10,34 @@ params:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo=TRUE,message=FALSE,warning=FALSE)
-repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)),'..'))
-out <- if(is.null(params$output_dir))file.path(repo,'outputs')else params$output_dir
+knitr::opts_chunk$set(echo=FALSE,message=FALSE,warning=FALSE)
+repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)), '..'))
+out <- if(is.null(params$output_dir)) file.path(repo,'outputs') else params$output_dir
+if(params$rebuild) {
+  source(file.path(repo,'functions/R/entrypoint.R'))
+  run_reproduction(repo,c('--figures','2','--output-dir',out))
+}
+run <- jsonlite::fromJSON(file.path(out,'run_manifest.json'))
 ```
 
-This standalone package includes the statistical recomputation and data-minimization milestones. Rebuilding requires the author-request inputs described in [data access](../data/external/README.md), alongside the Git inputs. Survival models, displayed Cox contrasts, TP53 dosage regression and all three chronology tests/BH families are recomputed and checked; DESeq2 and timing estimates remain frozen. Reference artwork is used only for comparison. Panel-level visual review against the current manuscript is complete; small rendering residuals are documented. A future changed render requires renewed review. See the [statistical methods](../docs/STATISTICAL_RECOMPUTATION.md), [scope](../docs/REPRODUCTION_SCOPE.md) and [validation record](../docs/VALIDATION.md).
+## Manuscript layout
 
-```{r reproduce}
-source(file.path(repo,'functions/R/entrypoint.R'))
-if(params$rebuild)run_reproduction(repo,c('--figures','2','--output-dir',out))
-stopifnot(file.exists(file.path(out,'figures/Figure_2.png')))
+```{r manuscript, results='asis', out.width="100%"}
+if(isTRUE(run$editorial_assembly)) {
+  knitr::include_graphics(file.path(out,'manuscript_layout/Figure_2.png'))
+} else {
+  cat('This build used the numeric tables only. The figure appears below.')
+}
 ```
 
-```{r figure, echo=FALSE, out.width="100%"}
+2 | TP53 allele evolution and survival in IDH-mutant astrocytoma. a, Plackett–Luce event orderings in ASTRO-1 and ASTRO-2. Lower scores indicate earlier events. Violins summarize 1,000 realizations per group, with medians and central 95% ranges. Dashed lines mark median whole-genome duplication (WGD) timing. Bars show prevalence in all tumors in each group. b, Kaplan–Meier overall survival in 252 patients. Shading shows 95% confidence intervals and ticks mark censoring (log-rank test). c, Adjusted Cox hazard ratios and 95% confidence intervals in 228 patients. d, Molecular timing of chromosome gains and WGD. Circle size shows the fraction of tumors with a timed event, color indicates molecular time and sector angle shows the share of timed burden. e,f, Age at the most recent common ancestor (e) and at diagnosis (f). Boxes show medians and interquartile ranges (IQRs), with whiskers to 1.5 × IQR and Benjamini–Hochberg (BH)-adjusted Wilcoxon comparisons. g, Percentage of realizations containing both events in the indicated order. ASTRO-2 values of 0% reflect absence of the corresponding 17p events from its fit. LOH, loss of heterozygosity. h, Estimated mutant versus total TP53 copies in primary tumors. Colored lines show group fits and the gray diagonal marks equal copy numbers.
+
+## Redraw from analysis data
+
+The R and Python scripts draw the following panels from processed measurements and model results. Panel letters follow the manuscript. Axis spacing and typography differ from the editorial layout above.
+
+```{r redraw, out.width="100%"}
 knitr::include_graphics(file.path(out,'figures/Figure_2.png'))
 ```
 
-The original manuscript captions and displayed event-label mappings are retained in [reference/main_figure_captions.txt](../reference/main_figure_captions.txt).
-
-The figure is available as a vector PDF in `outputs/figures/Figure_2.pdf`.
-
-```{r statistics}
-checks <- jsonlite::fromJSON(file.path(out,'verification/statistical_verification.json'),simplifyVector=FALSE)
-summary <- do.call(rbind,lapply(names(checks$checks),function(k){
- z<-checks$checks[[k]];data.frame(check=k,pass=z$pass,max_absolute_error=z$maximum_absolute_error)
-}))
-knitr::kable(summary,digits=10,caption='Shared numerical regression checks for this build')
-```
-
-```{r session}
-sessionInfo()
-```
+[Figure script](Fig2.R) · [R Markdown source](Fig2.Rmd) · [Data access](../data/external/README.md) · [Methods and validation](../docs/VALIDATION.md)

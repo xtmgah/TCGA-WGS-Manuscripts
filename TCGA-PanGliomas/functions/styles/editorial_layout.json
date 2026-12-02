@@ -1,0 +1,1500 @@
+{
+  "objects": [
+    {
+      "figure": 1,
+      "x": 0.0,
+      "y": 0.0,
+      "width": 510.0,
+      "height": 22.666667938232422,
+      "sha256": "315e32212426bbe153641ef048d2773a4b1fa291af10b08e17cdd4b2fc58dcf3",
+      "file": "Figure_1_header.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 0.0,
+      "y": 322.25,
+      "width": 510.0,
+      "height": 16.75,
+      "sha256": "31815f3cfe85ce843119f45106d668f988385a17174144ed5898a8575bfd29e7",
+      "file": "Figure_1_subtype_key.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 11.0,
+      "y": 341.0,
+      "width": 494.0,
+      "height": 73.0,
+      "sha256": "87af14cdffd4eb8cc7b55085756b33dd5308d9a60923892b575547eb02472c82",
+      "file": "Figure_1_b.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 31.0,
+      "y": 26.0,
+      "width": 413.0,
+      "height": 16.0,
+      "sha256": "61d9b836d7ab30ad49996e4df1eae5a4810efb8226e465759b107312e9fa5a2a",
+      "file": "Figure_1_pl_key.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 10.0,
+      "y": 43.0,
+      "width": 490.0,
+      "height": 132.0,
+      "sha256": "05c1a393d74286a032a73031b36161db9f76836f8ba2bd7a1491791d4f72fbbb",
+      "file": "Figure_1_a_PL_1.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 10.0,
+      "y": 186.0,
+      "width": 172.0,
+      "height": 142.0,
+      "sha256": "3ee8aaddda33d663329fcec0bac9fd85142f6eb303887b494627e9abd8f54b77",
+      "file": "Figure_1_a_PL_2.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 185.0,
+      "y": 186.0,
+      "width": 177.0,
+      "height": 142.0,
+      "sha256": "9935fcddd91c22e4cf7e5b74e79190da9b4ec7662a12f2a64828f075eb8ef86e",
+      "file": "Figure_1_a_PL_3.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 365.0,
+      "y": 186.0,
+      "width": 135.0,
+      "height": 142.0,
+      "sha256": "c5a759253edf20530b6ffcb78fd4e6bd14b634873211dedb62e738a45b57b8be",
+      "file": "Figure_1_a_PL_4.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 11.0,
+      "y": 417.0,
+      "width": 80.0,
+      "height": 90.0,
+      "sha256": "7936e34db06683fc345137b33389bd69af498ce6f80e6c97ceb6538b8d10d3cb",
+      "file": "Figure_1_c.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 95.0,
+      "y": 417.0,
+      "width": 72.0,
+      "height": 90.0,
+      "sha256": "f308c4bd47ddf4f399acf6ad77280dfde5877dd7e33dcc702fecc92b010dec1e",
+      "file": "Figure_1_d.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 171.0,
+      "y": 417.0,
+      "width": 73.0,
+      "height": 90.0,
+      "sha256": "32885d9a6ae7e76df98346f4a5f7abc7f9bea19e4c69697bc48b54130febfa27",
+      "file": "Figure_1_e.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 248.0,
+      "y": 417.0,
+      "width": 104.0,
+      "height": 90.0,
+      "sha256": "a199596fa7cdf86a857c0f2c24217f9b5dc113ab2c55e34bc3d937bfee8d66d6",
+      "file": "Figure_1_f.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 356.0,
+      "y": 417.0,
+      "width": 143.0,
+      "height": 90.0,
+      "sha256": "3c481613ca4a78b0508321136627d3a74ee283ed4a2f5e7dae94467a19f40bd4",
+      "file": "Figure_1_g.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 447.0,
+      "y": 343.0,
+      "width": 54.0,
+      "height": 71.0,
+      "sha256": "2228fefe9afa71eea478022d9469cb30cec2079966f7e6153cdfe7098197cc5d",
+      "file": "Figure_1_b_legend.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 248.0,
+      "y": 418.5,
+      "width": 104.0,
+      "height": 11.5,
+      "sha256": "db2f51abff9c9e82b313530ec66297ac8a7925b74838990c295263ce6911333d",
+      "file": "Figure_1_f_title.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 264.0,
+      "y": 430.0,
+      "width": 68.0,
+      "height": 10.5,
+      "sha256": "5fe76a39687981d621657d7f51189b5b835db7f6fc86636a75b33b9651a2773d",
+      "file": "Figure_1_f_legend.pdf"
+    },
+    {
+      "figure": 1,
+      "x": 387.0,
+      "y": 417.0,
+      "width": 103.0,
+      "height": 9.5,
+      "sha256": "74a4f6a37738900711a9eec0e48190d7fe0ca4513809ddbf70154b08fed8976d",
+      "file": "Figure_1_g_title.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 0.0,
+      "y": 0.0,
+      "width": 510.0,
+      "height": 22.666667938232422,
+      "sha256": "f8055d157352923f3a26cf29a78bf71c18ae50bc484f9939f88c3e59e9372f62",
+      "file": "Figure_2_header.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 353.0,
+      "y": 178.0,
+      "width": 154.0,
+      "height": 126.0,
+      "sha256": "c2b210c8d8cf5090a3b9b628c0fef50d9a4f8526d4916231514c383a38b1cec4",
+      "file": "Figure_2_c.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 31.0,
+      "y": 28.0,
+      "width": 314.0,
+      "height": 16.0,
+      "sha256": "7f12d0f479c20addb79e4c17f5694979bfbd8f8315da8b7f32d19df861fbd34d",
+      "file": "Figure_2_pl_key.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 10.0,
+      "y": 43.0,
+      "width": 335.0,
+      "height": 124.0,
+      "sha256": "1e8d1c7840b447317ea5d561a78efc0a64ecf81e81acc0ef95406c6dc83b9200",
+      "file": "Figure_2_a_PL_1.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 10.0,
+      "y": 173.0,
+      "width": 335.0,
+      "height": 131.0,
+      "sha256": "932b514c95e96cab3344f5d440f2ecfdc70b0ae62ea07b81363be702f6e1a3eb",
+      "file": "Figure_2_a_PL_2.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 11.0,
+      "y": 309.0,
+      "width": 494.0,
+      "height": 64.0,
+      "sha256": "0650a812f511c7042ef4ddaf49ff012b8eed06ad2e1d21b0ffec6fa0df782326",
+      "file": "Figure_2_d.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 353.0,
+      "y": 28.0,
+      "width": 147.0,
+      "height": 145.0,
+      "sha256": "130f9b17a2be8e4371d66886c0c3d0c34a66899ca03b4a8d389dd5e7d2bff1e5",
+      "file": "Figure_2_b.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 11.0,
+      "y": 379.0,
+      "width": 92.0,
+      "height": 123.0,
+      "sha256": "b2b64fc5c072b9687ba76c5ed9c5d27b80e409cd03981494c5d926098ed1685d",
+      "file": "Figure_2_e.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 114.0,
+      "y": 379.0,
+      "width": 93.0,
+      "height": 123.0,
+      "sha256": "f9e60d5023d6912446e06f0113fbe1d138bb33958f6dc9a9590042be3b345944",
+      "file": "Figure_2_f.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 385.0,
+      "y": 379.0,
+      "width": 114.0,
+      "height": 123.0,
+      "sha256": "265f763a751cda16ff599ac78f0a9b3dcf355ad718f3e412b14b956e58b2e86f",
+      "file": "Figure_2_h.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 218.0,
+      "y": 379.0,
+      "width": 159.0,
+      "height": 123.0,
+      "sha256": "c6e9257e32ed2def258e15554a5e64cb178440b164dd138fcbdec8a1493575c0",
+      "file": "Figure_2_g.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 398.0,
+      "y": 179.0,
+      "width": 66.0,
+      "height": 11.5,
+      "sha256": "4fdd8a22326c645681774503a90e795170bcb796a6d322c0c1d54976f8de7dcc",
+      "file": "Figure_2_c_title.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 441.0,
+      "y": 190.5,
+      "width": 60.0,
+      "height": 10.0,
+      "sha256": "4eae74904339881167e63b3ead27b76b382457fab04c43d6ada014a27e842dec",
+      "file": "Figure_2_c_legend.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 447.0,
+      "y": 311.0,
+      "width": 54.0,
+      "height": 62.0,
+      "sha256": "4d6ca519f3145c72fac6649b574949d31d5cda7770e290d82ca526590eaebd49",
+      "file": "Figure_2_d_legend.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 440.0,
+      "y": 40.5,
+      "width": 60.0,
+      "height": 18.0,
+      "sha256": "ec667858931378af74bc1c379e13daa176c7214415aa64990c803e97220dcd48",
+      "file": "Figure_2_b_legend.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 413.0,
+      "y": 385.5,
+      "width": 51.0,
+      "height": 14.5,
+      "sha256": "3d4567155d517a03e43426cfd10a89aad26bf9e140065084891aa2a4d344c2e6",
+      "file": "Figure_2_h_legend.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 257.0,
+      "y": 382.0,
+      "width": 84.0,
+      "height": 13.0,
+      "sha256": "1368865c64df4015f67a472570d1911ad14f03c9f7b1968d5d20dde71d53ebfa",
+      "file": "Figure_2_g_title.pdf"
+    },
+    {
+      "figure": 2,
+      "x": 262.0,
+      "y": 396.0,
+      "width": 79.0,
+      "height": 11.5,
+      "sha256": "67ba8a22098e3dbcedee1905c91f5bfac9fb5fa602dbea262755eb9a0ff281f6",
+      "file": "Figure_2_g_legend.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 14.0,
+      "y": 26.0,
+      "width": 300.0,
+      "height": 108.0,
+      "sha256": "da934c85cf96099792367aa192f2b6c05a93e03d4ada44fb6955c867aac5bc1e",
+      "file": "Figure_3_a.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 0.0,
+      "y": 0.0,
+      "width": 510.0,
+      "height": 22.666667938232422,
+      "sha256": "9dc8c2c44c7086f092b48fe644ea40e56f0ef5560ce2d311dcaa6ae3b21ee0d1",
+      "file": "Figure_3_header.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 14.0,
+      "y": 143.0,
+      "width": 176.0,
+      "height": 108.0,
+      "sha256": "5d53b58717cca6d059676b9256d8fbbaf5a5d6d54e6d17a122a01db15c29e18c",
+      "file": "Figure_3_c.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 109.0,
+      "y": 258.0,
+      "width": 132.0,
+      "height": 111.0,
+      "sha256": "3f3498336e8a06f8d1805328dc565fd31a586198a8db75d74370e621d2118a60",
+      "file": "Figure_3_h.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 12.0,
+      "y": 258.0,
+      "width": 94.0,
+      "height": 111.0,
+      "sha256": "84d230847ddd460c28c31412ee3fe2c34091a7b26bf8ff0d0d5f7e44a8ca1364",
+      "file": "Figure_3_g.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 398.0,
+      "y": 142.0,
+      "width": 94.0,
+      "height": 111.0,
+      "sha256": "16c26c07c25416c7e0397f57d71f69c4585567977d33cf9fcb556d33bd4d33db",
+      "file": "Figure_3_f.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 297.0,
+      "y": 142.0,
+      "width": 94.0,
+      "height": 111.0,
+      "sha256": "b516bb660be9a082d8c35ec1dd703d5bdfc7fe559f8d49052c6ba60a3d3619f8",
+      "file": "Figure_3_e.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 194.0,
+      "y": 142.0,
+      "width": 102.0,
+      "height": 111.0,
+      "sha256": "ad44becb1f6f0a966cd17ff207921624f6024b5ad84b595709c8858edc3689ba",
+      "file": "Figure_3_d.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 250.0,
+      "y": 256.0,
+      "width": 249.0,
+      "height": 117.0,
+      "sha256": "cfc5d6f0b6e050354108a7f0e5bd7574186e90300a47eb4ae6eebb6f3d38a2fd",
+      "file": "Figure_3_i.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 326.0,
+      "y": 22.0,
+      "width": 170.0,
+      "height": 117.0,
+      "sha256": "a83c2d68bf908503e4a1daa3ebd5f06587546581e07054dbffcaa77fe33f04f6",
+      "file": "Figure_3_b.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 11.0,
+      "y": 376.0,
+      "width": 210.0,
+      "height": 123.0,
+      "sha256": "c4b3282f72ea4da988719b08700201d83e0a56887c80c396b4f0791764dff074",
+      "file": "Figure_3_j.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 230.0,
+      "y": 374.0,
+      "width": 269.0,
+      "height": 129.0,
+      "sha256": "7800ccb537c539d71c08ae5dc98dda059d1f876bb7f1942592f1de76daec61ea",
+      "file": "Figure_3_k.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 103.0,
+      "y": 26.0,
+      "width": 120.0,
+      "height": 11.600000381469727,
+      "sha256": "ac6b7d2abc01dc63758a2dc7e0337cf71588771cda05dcd851abbf6257b8aab8",
+      "file": "Figure_3_a_title.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 15.0,
+      "y": 103.5,
+      "width": 163.0,
+      "height": 30.5,
+      "sha256": "f15681232cceb3b94ec30ba829a865d4574497304b14af6a2a502d71ed8d78fa",
+      "file": "Figure_3_a_legend_mutations.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 198.0,
+      "y": 103.5,
+      "width": 114.0,
+      "height": 25.5,
+      "sha256": "5fe942be01d31ecba11266edf78060dbfbfdf6bdb4d8db3676656259553e5761",
+      "file": "Figure_3_a_legend_copy_number.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 138.0,
+      "y": 162.5,
+      "width": 52.0,
+      "height": 18.0,
+      "sha256": "4ce5e9e0e6b23d12b359aba4b39046483650a08261a836511899cc7491e1b382",
+      "file": "Figure_3_c_legend.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 138.5,
+      "y": 358.5,
+      "width": 103.0,
+      "height": 9.5,
+      "sha256": "c5d25f794ba3722a3759c382f2264574767deda4399476a817908f8087ad69da",
+      "file": "Figure_3_h_legend.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 327.5,
+      "y": 256.0,
+      "width": 94.0,
+      "height": 11.25,
+      "sha256": "8648b292ab6effaec9dd53deb0e9cf2e27d257601ae1f53f47394a8556a1e281",
+      "file": "Figure_3_i_title.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 362.0,
+      "y": 267.25,
+      "width": 63.0,
+      "height": 7.0,
+      "sha256": "2a29f7c4a9ff433931210f781ac1a3712f0fe29b4f3bfe309e771418d175f661",
+      "file": "Figure_3_i_legend_direction.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 354.0,
+      "y": 26.5,
+      "width": 114.0,
+      "height": 10.0,
+      "sha256": "f58a5b24d5b7dcd691846ed84c7163fd1680f75d81936baad36d6ae03edfcd30",
+      "file": "Figure_3_b_legend.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 76.0,
+      "y": 378.0,
+      "width": 105.0,
+      "height": 12.0,
+      "sha256": "bd28059ae5ac6584eb5392050e2bc80a8459e14fe8d3d9a6cbefc551b7a5986d",
+      "file": "Figure_3_j_title.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 39.5,
+      "y": 397.0,
+      "width": 41.5,
+      "height": 26.0,
+      "sha256": "318ed298839b78e4b9b1b001c705d221d84dde87bba1c077428f997d91944cdf",
+      "file": "Figure_3_j_legend.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 345.0,
+      "y": 378.0,
+      "width": 103.0,
+      "height": 12.5,
+      "sha256": "16bae3f0899ad9f51c3927e334e8b189df4936a7332bb7cba91688465a51f99f",
+      "file": "Figure_3_k_title.pdf"
+    },
+    {
+      "figure": 3,
+      "x": 338.0,
+      "y": 392.5,
+      "width": 117.0,
+      "height": 10.75,
+      "sha256": "4c7237ff166849db7df9050f8e49ad317f7bc81abcd0d70e916d485ca7e67e20",
+      "file": "Figure_3_k_legend_direction.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 0,
+      "y": 0,
+      "width": 510,
+      "height": 22.67,
+      "sha256": "0ec7f7c651e8d5cce3dab1ba93a7200edc5e9c555a2c621783b97d2fe90b3a7a",
+      "file": "Figure_4_header.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 0,
+      "y": 0,
+      "width": 510,
+      "height": 22.67,
+      "sha256": "1118dba9c4d3a2397322582b5a1d175ed28bbf714a15f5a34ca262b2fd4b12e7",
+      "file": "Figure_5_header.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 318.0,
+      "y": 12.0,
+      "width": 182.0,
+      "height": 201.0,
+      "sha256": "ed120d992e02bb7b864285474bbd167fe792aeac11f6dcf5f8c58d41211afd59",
+      "file": "Figure_4_b.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 306.0,
+      "y": 221.0,
+      "width": 192.0,
+      "height": 119.0,
+      "sha256": "d0df7d3ecca72258dd64ee7a957ba66a389d1f5269bae15d456607bcb8902699",
+      "file": "Figure_4_c.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 35.0,
+      "y": 27.0,
+      "width": 413.0,
+      "height": 16.0,
+      "sha256": "ff6796d4ce8d5ac6848d6eea221ee28b4f71127eebb660411a972326a3f50fc9",
+      "file": "Figure_4_pl_key.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 449.0,
+      "y": 36.0,
+      "width": 51.0,
+      "height": 27.0,
+      "sha256": "112b23c8f2713dd41c8b401427d7e4ab57921b34a74dd0f9db18a38cf9f40126",
+      "file": "Figure_4_b_legend.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 377.33958435058594,
+      "y": 220.65740966796875,
+      "width": 64.0,
+      "height": 11.0,
+      "sha256": "7342125fe51b4c62fe13ae072f7236379f13ea42db75480704cf659b7fc363e4",
+      "file": "Figure_4_c_title.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 434.75048828125,
+      "y": 232.1116943359375,
+      "width": 64.0,
+      "height": 9.5,
+      "sha256": "37a073c8d858f049c0fa0d41d8180c95072689ffdbeaeccdb0b2fcf263381aab",
+      "file": "Figure_4_c_legend.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 14,
+      "y": 43,
+      "width": 304.0,
+      "height": 122.51834106445312,
+      "sha256": "d793d76b3b19b3f0f7fc732b137f415ca42b7be03115f6f5dd652f7c288f1cbf",
+      "file": "Figure_4_a_PL_1.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 14,
+      "y": 170.4,
+      "width": 304.0,
+      "height": 127.44837951660156,
+      "sha256": "811c4037925a89809892dfdd7481b1625fb230818205c019751d084c1a08a3c1",
+      "file": "Figure_4_a_PL_2.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 14,
+      "y": 302.2,
+      "width": 304.0,
+      "height": 125.5444564819336,
+      "sha256": "e74426d213a202e240f5c9ba6eb5d198a3a31e7499ec3f9ce634ee8900d971ef",
+      "file": "Figure_4_a_PL_3.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 12,
+      "y": 445,
+      "width": 494.0,
+      "height": 60.5,
+      "sha256": "d12a23bb39cf77fd7ac6f43bde28e3df6e2342dfde6e76aa8b95cf824b41186b",
+      "file": "Figure_4_e.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 448,
+      "y": 437.5,
+      "width": 54.0,
+      "height": 68.0,
+      "sha256": "dcdb9b4305aa68094763125565d667d065d40057607fce004852be775c171377",
+      "file": "Figure_4_e_legend.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 318,
+      "y": 346,
+      "width": 184,
+      "height": 91,
+      "sha256": "213096bd7fe95e5913c1d35c7ae1f6c90d92497261d7160f4853adeba3f29a3e",
+      "file": "Figure_4_d.pdf"
+    },
+    {
+      "figure": 4,
+      "x": 429,
+      "y": 337,
+      "width": 74,
+      "height": 9,
+      "sha256": "2245140b7310de31beee1f6be5f5d79c34095f046df50d743548b2a5511f2309",
+      "file": "Figure_4_d_legend.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 10,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "e29fa6a17292267e4bc1eb276d7d1ad98381f3e47ef186feb09a0f66b0796a3c",
+      "file": "Figure_5_a.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 80.7,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "360a86d1b0cd42b34b0d219a8356f3fe8a2c5f1040b2187418f0b01e11ffe802",
+      "file": "Figure_5_b.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 151.4,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "b8ec96523e716b36a2bee81e97483a24de8041dae916d794a6d71b3e77daa959",
+      "file": "Figure_5_c.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 222.1,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "cc0ace9ac0fb64b5607609fd796287d78a701fbf015c672897610f86ff9b4aa5",
+      "file": "Figure_5_d.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 292.8,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "d54f0f01229b4812cdcfe2e2c27819a9c398ee9b624f405280dc5ce5cc4c4734",
+      "file": "Figure_5_e.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 363.5,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "1b1eefe380fc6a848d4bcab714c5d2b4265e68ad140fe3ea2da0b5064147991a",
+      "file": "Figure_5_f.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 434.2,
+      "y": 24.65,
+      "width": 68.0,
+      "height": 99.73332977294922,
+      "sha256": "7bc05780a14ba6a1294194eb4793ebfe13d7fb8f5602ba491e30413090148d43",
+      "file": "Figure_5_g.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 0.0,
+      "y": 126.79473293699361,
+      "width": 180.08470243566174,
+      "height": 150.09961456091102,
+      "sha256": "b014d04b36bfc87168c69fbcc83c837d8482cad3555e688217296ecc21871a2b",
+      "file": "Figure_5_h.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 405.1905804802389,
+      "y": 126.79473293699361,
+      "width": 105.04940975413604,
+      "height": 150.09961456091102,
+      "sha256": "a23973fe73d98214021b30596cc0d0219acc0fe9fa382d7ba232829a2511ec43",
+      "file": "Figure_5_j.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 182.08564357383577,
+      "y": 126.79473293699361,
+      "width": 218.1025840609681,
+      "height": 150.09961456091102,
+      "sha256": "72c65e0cae76a9d4d986485f7660eb3aca0e89a41fd27764ad257e20a7a20e50",
+      "file": "Figure_5_i.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 49.4244695925245,
+      "y": 124.7841293292485,
+      "width": 78.2343515433517,
+      "height": 13.255084027483448,
+      "sha256": "3b96e026f22d8cc09d2a054b80c65b9643da695f211ab210245f1cb444f00668",
+      "file": "Figure_5_h_title.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 150.47199707031248,
+      "y": 135.1967989257515,
+      "width": 32.212705365349265,
+      "height": 42.13550724797286,
+      "sha256": "b1a5babcbf270635ab0dcec749f4533abaab9d0161676d011d53a9d524d33762",
+      "file": "Figure_5_h_legend.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 425.6014035692401,
+      "y": 124.7841293292485,
+      "width": 64.22776357613357,
+      "height": 14.237411347908257,
+      "sha256": "949a91fd86ebedd4b611c8f19940103da51ef50fb87d6e5aa1cd315c1cfe3a85",
+      "file": "Figure_5_j_title.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 418.59810958563105,
+      "y": 133.82154067715675,
+      "width": 79.23482211243875,
+      "height": 12.469222171143592,
+      "sha256": "bcb84a0d75da0f4db6c55217c13479363f382a0f72867ea8b68f09dbed8f9a53",
+      "file": "Figure_5_j_subtitle.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 211.50070178462008,
+      "y": 124.7841293292485,
+      "width": 159.2724676393995,
+      "height": 15.219738668333065,
+      "sha256": "4eae099cf1292685b121e23dbb3525433120de6494ddab0bae7848e2c02c6bcf",
+      "file": "Figure_5_i_title.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 212.0009370691636,
+      "y": 135.1967989257515,
+      "width": 68.22964585248162,
+      "height": 13.451549491568407,
+      "sha256": "f8cb1170f185f8a57aff457e3fa9ca794eae9eec482a954b556028cee0698ca2",
+      "file": "Figure_5_i_subtitle_prevalence.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 302.0432882869944,
+      "y": 135.1967989257515,
+      "width": 80.73552796606926,
+      "height": 13.451549491568407,
+      "sha256": "265a0ed5ec6704a441abb2a43b2a979020a75d3f582e8bde0f50358360ff6cde",
+      "file": "Figure_5_i_subtitle_co_carriage.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 206.49834893918504,
+      "y": 143.4483484173199,
+      "width": 80.23529268152573,
+      "height": 18.559651557777414,
+      "sha256": "d7b4ef4d86df74895f18f1181a34522459326fb1d8c5596519723602b605afa3",
+      "file": "Figure_5_i_legend_groups.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 179.48564357383577,
+      "y": 251.1114227358791,
+      "width": 109.24893918504903,
+      "height": 18.559651557777407,
+      "sha256": "52aeea58dc1f957f124755e1d266b4d2f3dd42780b30f9262b64c4a1ac9d396b",
+      "file": "Figure_5_i_legend_prevalence.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 179.48564357383577,
+      "y": 264.86400522182646,
+      "width": 96.24282178691787,
+      "height": 13.05861856339847,
+      "sha256": "23ec6cc6edde3379d4c43bdf6c277e58d36a57b5796afa6610b421452aa504ab",
+      "file": "Figure_5_i_legend_enrichment.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 8.003764552696078,
+      "y": 280.2640329144555,
+      "width": 160.07529105392155,
+      "height": 101.79127352348665,
+      "sha256": "e435172a68f46e43504b8f3842ac2edd87342a2c2fa938cdd9c418ec9ef4aaa4",
+      "file": "Figure_5_k.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 174.08187902113968,
+      "y": 280.2640329144555,
+      "width": 160.07529105392155,
+      "height": 101.79127352348665,
+      "sha256": "af5c4bd6d3c14e7871639567340f0f6b5999e9990868caf69494cca607f1c2cb",
+      "file": "Figure_5_l.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 340.1599934895833,
+      "y": 280.2640329144555,
+      "width": 160.07529105392155,
+      "height": 101.79127352348665,
+      "sha256": "4a2c8a623a81cecb955c0bf1a7e1ed0f7dce53a737d64f1171bcfab893510796",
+      "file": "Figure_5_m.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 464.6197557636335,
+      "y": 288.6261700631387,
+      "width": 38.21552877987132,
+      "height": 25.55825470469733,
+      "sha256": "31533c405681d28978224f4a08fbb51c984bff044e793b48f3161fc5d6643e2e",
+      "file": "Figure_5_m_legend.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 7.003293983609068,
+      "y": 387.82524164127,
+      "width": 254.11952454810046,
+      "height": 118.47151228362436,
+      "sha256": "f91bd097c1c41b03c4edc362497a3028e70db28439e3604f15add7bb1752de2a",
+      "file": "Figure_5_n.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 267.1256419462316,
+      "y": 387.82524164127,
+      "width": 233.10964259727325,
+      "height": 118.47151228362436,
+      "sha256": "a40a6bf1e5686eba981219296a68cd637c86b91117bf2ccf891ee1fa1748f3f5",
+      "file": "Figure_5_o.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 98.44752747778799,
+      "y": 386.81546328266086,
+      "width": 71.23105755974264,
+      "height": 12.952330501780795,
+      "sha256": "1b56cb153dee96b1b32c748e63dcb16def969c72a1e3b24d4deff16b0509cfa5",
+      "file": "Figure_5_n_title.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 220.50493690640317,
+      "y": 399.1396810034406,
+      "width": 39.215999348958306,
+      "height": 35.811766596775385,
+      "sha256": "eff2d765be6d9e6088897461a616af17ac771fd12fc3a8196361694505aee779",
+      "file": "Figure_5_n_legend.pdf"
+    },
+    {
+      "figure": 5,
+      "x": 469.62210860906856,
+      "y": 410.66878790352484,
+      "width": 33.21317593443628,
+      "height": 33.028878724341304,
+      "sha256": "eb75b9db489caf7c20828f747a839db56ebcaa4d81947f9de0793c7b19350e63",
+      "file": "Figure_5_o_legend.pdf"
+    }
+  ],
+  "letters": [
+    {
+      "figure": 1,
+      "label": "a",
+      "x": 10.322842050895646,
+      "baseline_y": 36.25292950573293,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "b",
+      "x": 10.322842050895646,
+      "baseline_y": 348.24911911473185,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "c",
+      "x": 9.000064965139002,
+      "baseline_y": 424.3005203969678,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "d",
+      "x": 92.99923670167081,
+      "baseline_y": 424.3005203969678,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "e",
+      "x": 168.9984774704382,
+      "baseline_y": 424.3005203969678,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "f",
+      "x": 245.99823924623783,
+      "baseline_y": 424.3005203969678,
+      "size": 8.5
+    },
+    {
+      "figure": 1,
+      "label": "g",
+      "x": 353.9974212215357,
+      "baseline_y": 424.3005203969678,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "a",
+      "x": 10.322842050895646,
+      "baseline_y": 36.25292950573293,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "b",
+      "x": 352.31919482971546,
+      "baseline_y": 35.252393247088555,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "c",
+      "x": 352.31919482971546,
+      "baseline_y": 185.25111199204954,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "d",
+      "x": 10.322842050895646,
+      "baseline_y": 316.2497383899944,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "e",
+      "x": 9.000064965139002,
+      "baseline_y": 386.30078942344363,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "f",
+      "x": 111.99929854546272,
+      "baseline_y": 386.30078942344363,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "g",
+      "x": 215.99836395059577,
+      "baseline_y": 386.30078942344363,
+      "size": 8.5
+    },
+    {
+      "figure": 2,
+      "label": "h",
+      "x": 382.99796154727665,
+      "baseline_y": 386.30078942344363,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "a",
+      "x": 10.322842050895648,
+      "baseline_y": 33.25333394260035,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "b",
+      "x": 324.5,
+      "baseline_y": 33.2533,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "c",
+      "x": 10.3228,
+      "baseline_y": 149.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "d",
+      "x": 191.5,
+      "baseline_y": 149.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "e",
+      "x": 294.5,
+      "baseline_y": 149.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "f",
+      "x": 395.5,
+      "baseline_y": 149.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "g",
+      "x": 10.3228,
+      "baseline_y": 265.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "h",
+      "x": 108.0,
+      "baseline_y": 265.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "i",
+      "x": 247.5,
+      "baseline_y": 265.25,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "j",
+      "x": 9.000064965139002,
+      "baseline_y": 381.3005522160174,
+      "size": 8.5
+    },
+    {
+      "figure": 3,
+      "label": "k",
+      "x": 228.00170297706686,
+      "baseline_y": 381.2995761128414,
+      "size": 8.5
+    },
+    {
+      "figure": 4,
+      "label": "a",
+      "x": 10.322842050895646,
+      "baseline_y": 36.25292950573293,
+      "size": 8.5
+    },
+    {
+      "figure": 4,
+      "label": "b",
+      "x": 317.3196733116645,
+      "baseline_y": 31.252393247088555,
+      "size": 8.5
+    },
+    {
+      "figure": 4,
+      "label": "c",
+      "x": 317.320849734382,
+      "baseline_y": 225.67300874384216,
+      "size": 8.5
+    },
+    {
+      "figure": 4,
+      "label": "d",
+      "x": 317.5,
+      "baseline_y": 344.1,
+      "size": 8.5
+    },
+    {
+      "figure": 4,
+      "label": "e",
+      "x": 10.32,
+      "baseline_y": 451.65,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "a",
+      "x": 9.2,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "b",
+      "x": 79.9,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "c",
+      "x": 150.6,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "d",
+      "x": 221.29999999999998,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "e",
+      "x": 292.0,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "f",
+      "x": 362.7,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "g",
+      "x": 433.4,
+      "baseline_y": 33.55,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "h",
+      "x": 10.327699661254883,
+      "baseline_y": 133.14445395988506,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "i",
+      "x": 182.40699768066406,
+      "baseline_y": 133.14445395988506,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "j",
+      "x": 405.5090026855469,
+      "baseline_y": 133.14445395988506,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "k",
+      "x": 4.3269500732421875,
+      "baseline_y": 286.04208337172025,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "l",
+      "x": 170.40322875976562,
+      "baseline_y": 286.04208337172025,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "m",
+      "x": 336.4794921875,
+      "baseline_y": 286.04208337172025,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "n",
+      "x": 7.326169967651367,
+      "baseline_y": 394.23903904965044,
+      "size": 8.5
+    },
+    {
+      "figure": 5,
+      "label": "o",
+      "x": 267.4459228515625,
+      "baseline_y": 394.23903904965044,
+      "size": 8.5
+    }
+  ],
+  "texts": [
+    {
+      "figure": 1,
+      "value": "Pan-glioma ordering",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 34.17666053771973,
+      "y": 43.335296630859375,
+      "target_glyph_origin": [
+        35.49960136413574,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "814 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 92.77230415344238,
+      "y": 44.08089233398437,
+      "target_glyph_origin": [
+        94.09524116516113,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "Group 1 (GBM-enriched)",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 34.17666053771973,
+      "y": 186.33529663085938,
+      "target_glyph_origin": [
+        35.49960136413574,
+        194.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "406 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 34.17666053771973,
+      "y": 194.58089233398437,
+      "target_glyph_origin": [
+        35.49960136413574,
+        201.5
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "Group 2 (ASTRO-enriched)",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 209.17509269714355,
+      "y": 186.33529663085938,
+      "target_glyph_origin": [
+        210.49799919128418,
+        194.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "251 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 209.17509269714355,
+      "y": 194.58089233398437,
+      "target_glyph_origin": [
+        210.49799919128418,
+        201.5
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "Group 3 (OLIGO-enriched)",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 389.17359352111816,
+      "y": 186.33529663085938,
+      "target_glyph_origin": [
+        390.4965000152588,
+        194.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "157 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 389.17359352111816,
+      "y": 194.58089233398437,
+      "target_glyph_origin": [
+        390.4965000152588,
+        201.5
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 2,
+      "value": "ASTRO-1",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 34.177059173583984,
+      "y": 43.335296630859375,
+      "target_glyph_origin": [
+        35.5,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 2,
+      "value": "172 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 62.479959106445314,
+      "y": 44.08089233398437,
+      "target_glyph_origin": [
+        63.80289993286133,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 2,
+      "value": "ASTRO-2",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.792245388031,
+      "x": 34.177059173583984,
+      "y": 173.33529663085938,
+      "target_glyph_origin": [
+        35.5,
+        181.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 2,
+      "value": "91 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 62.479959106445314,
+      "y": 174.08089233398437,
+      "target_glyph_origin": [
+        63.80289993286133,
+        181.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "GBM-1",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.788897514343,
+      "x": 38.17686080932617,
+      "y": 43.334503173828125,
+      "target_glyph_origin": [
+        39.49980163574219,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "160 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 60.659497833251955,
+      "y": 44.08089233398437,
+      "target_glyph_origin": [
+        61.98243865966797,
+        51.0
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "GBM-2",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.788897514343,
+      "x": 38.17686080932617,
+      "y": 170.73448014542413,
+      "target_glyph_origin": [
+        39.49980163574219,
+        178.4
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "134 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 60.659497833251955,
+      "y": 171.48086930558037,
+      "target_glyph_origin": [
+        61.98243865966797,
+        178.4
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "GBM-3",
+      "font": "RobotoCondensed-Regular",
+      "size": 6.788897514343,
+      "x": 38.17686080932617,
+      "y": 302.53454759987244,
+      "target_glyph_origin": [
+        39.49980163574219,
+        310.2
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 4,
+      "value": "105 tumors",
+      "font": "RobotoCondensed-Regular",
+      "size": 5.75,
+      "x": 60.659497833251955,
+      "y": 303.2808452072943,
+      "target_glyph_origin": [
+        61.98243865966797,
+        310.2
+      ],
+      "color": 2236962
+    },
+    {
+      "figure": 1,
+      "value": "Pooled three-group fit",
+      "font": "RobotoCondensed-Bold",
+      "size": 6.55,
+      "x": 31.68,
+      "y": 174.16,
+      "color": 4409937
+    }
+  ]
+}
