@@ -1,11 +1,14 @@
-# Shared implementation
+# Figure code
 
-`R/` contains survival/statistical recomputation and ggplot2 panels. `python/` contains input verification, AC2 aggregation, native-vector drawing and composition. `styles/figures.json` fixes current panel positions and page dimensions; `fonts/` contains the exact Python rendering fonts and their license.
+The scripts in [Rscripts](../Rscripts) call the same [R entry point](R/entrypoint.R) and [Python driver](python/run.py). The driver validates the compressed inputs, runs the statistics, draws the selected figures and writes a run manifest.
 
-The plotting functions were extracted from the existing project's publication/refinement code, then adapted to the isolated workspace. `recompute.R`, `ac2_aggregate.py`, `ac2_statistics.R` and `ac2_validate.py` perform the tractable scientific recalculations. `render.py` composes freshly drawn panels. No function reads the manuscript reference PDFs to construct a figure.
+| Stage | Implementation |
+| --- | --- |
+| Numerical refits, Kaplan–Meier curves, multiple testing and density estimates | [revision_statistics.R](R/revision_statistics.R) |
+| Gain-time permutations, ecDNA counts and cohort checks | [figure5_checks.py](python/figure5_checks.py) |
+| Figures 1–4, clinical panels, ordering and shared styles | [astro_figures.py](python/astro_figures.py), [ordering_clinical.py](python/ordering_clinical.py), [figure_style.py](python/figure_style.py) |
+| Figure 5 | [gbm_figure.py](python/gbm_figure.py) |
+| Layout from editable exports and comparison with manuscript pages | [assemble_editorial.py](python/assemble_editorial.py), [editorial_review.py](python/editorial_review.py) |
+| HTML reports | [reports.R](R/reports.R) |
 
-Paths resembling the historical project hierarchy are logical paths **inside `outputs/.work`**. `data/manifest.tsv` supplies their contents. They never resolve against the original parent project. The historical helper filenames reflect provenance; they do not imply that old figure layouts are used. Author/project licensing for scientific code and data has not been newly assigned by this packaging work.
-
-`styles/title_positions.json` records static title text and physical typography only. `python/polish.py` applies the manuscript’s title positions, vector legend translations, and local key backgrounds to newly generated panels. `title_streams.py` and `legend_streams.py` edit individual PDF text operations without resampling scientific marks. The fixed `pypdf` version is needed for their PDF parsing. Reference PDFs are never opened by these renderers; only `tests/verify.py` reads them. All 49 panels are compared at 150 and 300 dpi, with separate checks of text, font, size, color and origin.
-
-`python/cairo_spaces.py` normalizes proven-empty space glyphs emitted in separate Type3 fonts by newer Cairo builds. It preserves visible glyphs and positions for the layout steps; tests compare pixels and extracted labels. `python/common.py` selects the exact bundled Roboto Condensed faces so system-font cache order cannot change the Python figures. Register the variable fonts in `fonts/system/` for macOS R/Cairo. See `docs/ENVIRONMENT_VALIDATION.md` for the freshly installed environment and checks.
+For maintainers, [prepare_inputs.py](python/prepare_inputs.py) derives the analysis tables from the three checksum-pinned author archives. [package.py](python/package.py) builds separate code and request archives. See the [distribution review](../docs/DATA_DISTRIBUTION.md).

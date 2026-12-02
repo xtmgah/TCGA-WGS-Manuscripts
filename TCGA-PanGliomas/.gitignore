@@ -13,3 +13,5 @@ __pycache__/
 .RData
 .Ruserdata
 .DS_Store
+panglioma-request-data*.tar.gz
+Rscripts/*.knit.md

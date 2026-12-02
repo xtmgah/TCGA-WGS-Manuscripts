@@ -1,5 +1,5 @@
 ---
-title: "Fig. 3: Selective structural remodeling in astrocytomas"
+title: "Figure 3. Driver alterations and chromothripsis across astrocytoma histories"
 output:
   html_document:
     self_contained: true
@@ -10,35 +10,34 @@ params:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo=TRUE,message=FALSE,warning=FALSE)
-repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)),'..'))
-out <- if(is.null(params$output_dir))file.path(repo,'outputs')else params$output_dir
+knitr::opts_chunk$set(echo=FALSE,message=FALSE,warning=FALSE)
+repo <- normalizePath(file.path(dirname(knitr::current_input(dir=TRUE)), '..'))
+out <- if(is.null(params$output_dir)) file.path(repo,'outputs') else params$output_dir
+if(params$rebuild) {
+  source(file.path(repo,'functions/R/entrypoint.R'))
+  run_reproduction(repo,c('--figures','3','--output-dir',out))
+}
+run <- jsonlite::fromJSON(file.path(out,'run_manifest.json'))
 ```
 
-This standalone package includes the statistical recomputation and data-minimization milestones. Rebuilding requires the author-request inputs described in [data access](../data/external/README.md), alongside the Git inputs. All 28 CT/continuous tests, the TERT-promoter test, feature effects/BH and the gain-timing permutation are recomputed. The displayed matrix retains 88 primary CT-positive patients. Reference artwork is used only for comparison. Panel-level visual review against the current manuscript is complete; small rendering residuals are documented. A future changed render requires renewed review. See the [statistical methods](../docs/STATISTICAL_RECOMPUTATION.md), [scope](../docs/REPRODUCTION_SCOPE.md) and [validation record](../docs/VALIDATION.md).
+## Manuscript layout
 
-```{r reproduce}
-source(file.path(repo,'functions/R/entrypoint.R'))
-if(params$rebuild)run_reproduction(repo,c('--figures','3','--output-dir',out))
-stopifnot(file.exists(file.path(out,'figures/Figure_3.png')))
+```{r manuscript, results='asis', out.width="100%"}
+if(isTRUE(run$editorial_assembly)) {
+  knitr::include_graphics(file.path(out,'manuscript_layout/Figure_3.png'))
+} else {
+  cat('This build used the numeric tables only. The figure appears below.')
+}
 ```
 
-```{r figure, echo=FALSE, out.width="100%"}
+3 | Driver alterations and chromothripsis across astrocytoma histories. a–c, Driver mutations and regional copy-number states in ASTRO-1 and ASTRO-2 (a), with event prevalence at TP53 (b) and CIC (c). Denominators are all tumors in each group. Mutations can occur with regional gain or loss of heterozygosity (LOH). d–h, TERT promoter hotspot prevalence (d), variance-stabilized TERT expression (e), tumor-to-normal telomere length ratio (f), structural-variant burden (g) and high-confidence chromothripsis (h). Boxes show medians and interquartile ranges (IQRs), with whiskers to 1.5 × IQR. Brackets show Benjamini–Hochberg (BH) q values across 29 tests (Fisher’s exact in d,h and Wilcoxon in e–g). i, Standardized mean differences (ASTRO-1 minus ASTRO-2). The largest rearrangement cluster and maximum number of oscillating copy-number segments are measured within high-confidence chromothripsis calls. The q values cover the 12 displayed features. j, Differential expression in 228 primary tumors, adjusted for RNA plate, age, purity and grade. Positive log₂ fold changes indicate higher expression in ASTRO-2. k, Hallmark enrichment in the same analysis. Negative scores favor ASTRO-1 and positive scores favor ASTRO-2. Shown are the five most significant ASTRO-2 sets, the p53 pathway and the single significant ASTRO-1 set (BH correction across 50 sets).
+
+## Redraw from analysis data
+
+The R and Python scripts draw the following panels from processed measurements and model results. Panel letters follow the manuscript. Axis spacing and typography differ from the editorial layout above.
+
+```{r redraw, out.width="100%"}
 knitr::include_graphics(file.path(out,'figures/Figure_3.png'))
 ```
 
-The original manuscript captions and displayed event-label mappings are retained in [reference/main_figure_captions.txt](../reference/main_figure_captions.txt).
-
-The figure is available as a vector PDF in `outputs/figures/Figure_3.pdf`.
-
-```{r statistics}
-checks <- jsonlite::fromJSON(file.path(out,'verification/statistical_verification.json'),simplifyVector=FALSE)
-summary <- do.call(rbind,lapply(names(checks$checks),function(k){
- z<-checks$checks[[k]];data.frame(check=k,pass=z$pass,max_absolute_error=z$maximum_absolute_error)
-}))
-knitr::kable(summary,digits=10,caption='Shared numerical regression checks for this build')
-```
-
-```{r session}
-sessionInfo()
-```
+[Figure script](Fig3.R) · [R Markdown source](Fig3.Rmd) · [Data access](../data/external/README.md) · [Methods and validation](../docs/VALIDATION.md)
